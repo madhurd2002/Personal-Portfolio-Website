@@ -1,0 +1,269 @@
+body{
+    background-image: url(pexels-codioful-7130540.jpg);
+    background-size: cover;        
+    background-position: center;   
+    background-repeat: no-repeat; 
+    font-family: Arial, sans-serif;
+}
+
+
+#top{
+   padding: 1px;
+}
+#first{
+    a.nav-link{
+        color:rgb(215, 113, 215);
+    }
+    a.nav-link:hover{
+        color:white
+    }
+    font-size: 130%;
+}
+
+#m{
+    color:rgb(215, 113, 215);
+}
+
+
+#mid{
+    text-align: center;
+    padding-top: 40px;
+}
+
+.purple{
+    color:purple;
+}
+
+.info h1{
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.info p{
+    font-size: 22px;
+    line-height: 1.6;
+    max-width: 400px;
+}
+
+.hero{
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+    padding:50px
+}
+
+.image {
+    width: 30%;
+    text-align: right;
+    margin-right: 100px;
+}
+
+.image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+#about-content{
+    display: block;
+    color: white;
+    background-color: purple;
+    padding-top: 20px;
+    margin-top: 80px;
+    padding-left: 50px;
+    text-align: left;
+    
+}
+
+#about-content p{
+    max-width: 600px;
+    padding-bottom: 20px;
+}
+
+.box{
+    background-color:rgb(198, 136, 198);
+    padding-left: 100px;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+
+/* layout */
+.experience-section {
+    display: flex;
+    align-items: flex-start;
+    padding: 40px 80px;
+    margin-left: 70px;
+}
+
+/* timeline line */
+.timeline {
+    position: relative;
+    margin-right: 30px;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 25px;
+    top: 0;
+    width: 2px;
+    height: 100%;
+    /* background-color: #ce2626; */
+}
+
+/* circle */
+.circle {
+    width: 50px;
+    height: 50px;
+    background-color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 70px;
+}
+
+.circle img {
+    width: 30px;
+}
+
+/* card */
+.card {
+    background: rgb(215, 113, 215);
+    padding: 30px;
+    border-radius: 20px;
+    width: 800px;
+    /* margin-right: 50px; */
+   
+    /* box-shadow: 0 0 20px rgba(0,0,0,0.3); */
+    
+}
+
+/* header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.company {
+    color: black;
+    margin-top: 5px;
+}
+
+.date {
+    color: black;
+}
+
+/* list */
+ul {
+    margin-top: 20px;
+    padding-left: 20px;
+}
+
+ul li {
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+#tech{
+    background-color: purple;
+}
+
+#techy{
+    background-color: rgb(215, 113, 215);
+    padding: 20px;
+}
+
+.full-height {
+    height: 100vh; /* full screen height */
+}
+
+.left {
+    background-color: #d6d3d1; /* your light color */
+}
+
+.right {
+    background: linear-gradient(to bottom, #a0007d, #6a0572); /* purple gradient */
+}
+
+/* form box */
+.form-box {
+    width: 70%;
+}
+
+#last{
+    margin-top: 50px;
+    padding-right: 30px;
+}
+
+.main{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    margin: 30px;
+    
+}
+
+.form-card{
+    border-radius: 5px;
+    background: linear-gradient(to bottom, #a0007d, #6a0572);
+    width:500px;
+    padding: 40px;
+    color: white;
+    box-shadow: 0 0 20px rgba(0,0,0,0.4);
+}
+
+.form-card label{
+    font-size: 22px;
+    color: white;
+    display: block;
+}
+
+.form-card input,
+.form-card textarea{
+    width:100%;
+    border: 1px solid black;
+    border-bottom: 1px solid #aaa6c3;
+    margin-top: 5px;
+}
+
+.form-card textarea{
+    height:100px;
+    resize: none;
+}
+
+.form-card button{
+    background: linear-gradient(to right, #a855f7, #6366f1);
+    color: white;
+    margin-top: 30px;
+    padding: 12px 18px;
+    border-radius: 5px solid black;
+    cursor: pointer;
+}
+
+.form-card button:hover{
+    opacity:0.9;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+.icons img{
+    width:40px;
+    height:40px;
+    margin-bottom:45px ;
+}
+
+.icon-container{
+    display: flex;
+    gap:20px;
+    align-items: center;
+}
+
+
+/* @media (max-width: 720px){
+
+} */
